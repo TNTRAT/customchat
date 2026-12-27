@@ -2322,7 +2322,7 @@
                     if (window._mapInstance) window._mapInstance.remove();
                     map = L.map('map', { center: [56.1365, 40.3966], zoom: 13, zoomControl: false, attributionControl: false });
                     window._mapInstance = map;
-                    L.tileLayer('https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json?key=cb1_2hxd_1_03b6c0b2399bbb6682a3f049', { maxZoom: 19 }).addTo(map);
+                    L.tileLayer('https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_2hxd_1_03b6c0b2399bbb6682a3f049', { maxZoom: 19 }).addTo(map);
                     L.control.zoom({ position: 'bottomright' }).addTo(map);
                     setTimeout(() => {
                         const zi = document.querySelector('.leaflet-control-zoom-in');
